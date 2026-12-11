@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "gates": [
+    {
+      "id": "go-build",
+      "argv": [
+        "go",
+        "build",
+        "-buildvcs=false",
+        "./..."
+      ],
+      "cwd": ".",
+      "timeoutMs": 120000
+    },
+    {
+      "id": "go-test",
+      "argv": [
+        "go",
+        "test",
+        "-buildvcs=false",
+        "./..."
+      ],
+      "cwd": ".",
+      "timeoutMs": 120000
+    }
+  ]
+}

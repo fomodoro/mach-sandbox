@@ -1,0 +1,7 @@
+/dist/
+/coverage.out
+/server
+/server.exe
+.env
+*.pem
+*.key
